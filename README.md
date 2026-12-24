@@ -1,4 +1,3 @@
-# Secure_Bank_Terminal
 # SecureBank Terminal
 
 ### RFID and PIN-Based ATM Transaction Simulator using LPC2148 and Linux C
@@ -483,4 +482,4 @@ Through this project, I gained practical experience in:
 
 **JAKKULA BAJI**
 
-Embedded Systems|
+Embedded Systems
